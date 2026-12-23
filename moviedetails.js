@@ -162,7 +162,7 @@ function mapTMDBDetails(m) {
         runtime: m.runtime || null,
         gener: [],
         alt: "",
-        show: `${WORKER_URL}/embed?url=https://vidsrc.icu/embed/movie/${m.id}`
+        show: `${WORKER_URL}/embed?url=https://vidbox.ac/watch/movie${m.id}`
     };
 }
 
