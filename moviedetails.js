@@ -137,7 +137,7 @@ function mapTMDBMovie(m) {
             ? m.credits.cast.slice(0, 12).map(c => c.name).filter(Boolean)
             : (Array.isArray(m.cast) ? m.cast : []),
         alt: "",
-        show: `${WORKER_URL}/embed?url=https://vidsrc.icu/embed/movie/${m.id}`,
+        show: `https://vidbox.ac/watch/movie/${m.id}`,
         source: 'toppicks'
     };
 }
@@ -162,7 +162,7 @@ function mapTMDBDetails(m) {
         runtime: m.runtime || null,
         gener: [],
         alt: "",
-        show: `${WORKER_URL}/embed?url=https://vidbox.ac/watch/movie${m.id}`
+        show: `https://vidbox.ac/watch/movie/${m.id}`
     };
 }
 
